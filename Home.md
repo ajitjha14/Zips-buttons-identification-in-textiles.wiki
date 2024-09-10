@@ -3,7 +3,7 @@
 ### Goal of the project: Identify the hard parts e.g. zip, and buttons in the textile, and move the robot arm to this position
 
 - Robot: ViperX-250
-- Link: https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/vx250.html
+- Link: https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250.html
 
 Work breakdown 
 
