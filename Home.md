@@ -1,4 +1,4 @@
-Welcome to the textile_sorting_NIRcamera wiki!
+
 
 ### Goal of the project: Identify the hard parts e.g. zip, and buttons in the textile, and move the robot arm to this position
 
