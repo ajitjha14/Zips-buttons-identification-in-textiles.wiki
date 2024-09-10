@@ -4,6 +4,7 @@
 
 - Robot: ViperX-250
 - Link: https://docs.trossenrobotics.com/interbotix_xsarms_docs/specifications/wx250.html
+- Object detection using YOLOv8: https://youtu.be/wuFCDEt2zIQ?si=SFqng1sdtB_er2Kv 
 
 Work breakdown 
 
